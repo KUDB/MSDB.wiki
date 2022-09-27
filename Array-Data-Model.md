@@ -1,0 +1,5 @@
+## Array Data Model
+The array data model that array databases adopt is composed of _dimensions_ and _array cells_. The dimensions define a multidimensional space, where each dimension has a finite set of consecutive integers. Each combination of dimension values (i.e., array indices) designates an array cell. Array cells can either be empty or hold a collection of values called _attributes_.
+
+## Data Partitioning
+In general, as the size of an array is too large to be loaded into memory at once, the array can be partitioned into sub-arrays called, _chunks_ and _blocks_. The sizes of the chunk and block are specified by users in MSDB. The chunks serve as the physical unit of I/O and the blocks serve as the unit of query processing. Using the partitioning strategy, MSDB can load just the required part of an array for query processing. If all the array cells in a chunk are empty, the database does not assign storage space for the chunk and can skip all cells in the chunk during query processing.
