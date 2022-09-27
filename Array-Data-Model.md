@@ -1,4 +1,3 @@
-## Array Data Model
 The array data model that array databases adopt is composed of _dimensions_ and _array cells_. The dimensions define a multidimensional space, where each dimension has a finite set of consecutive integers. Each combination of dimension values (i.e., array indices) designates an array cell. Array cells can either be empty or hold a collection of values called _attributes_.
 
 ## Data Partitioning
