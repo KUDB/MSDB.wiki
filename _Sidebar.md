@@ -2,7 +2,7 @@
 * [Array Data Model](https://github.com/KUDB/MSDB/wiki/Array-Data-Model)
 
 ## Operators
-* Between
+* [Between](https://github.com/KUDB/MSDB/wiki/Operator::Between)
 * Build
 * filter
 * Insert
@@ -11,4 +11,4 @@
 * Save
 
 ## How to
-* User Defined Function
+* [User Defined Function](https://github.com/KUDB/MSDB/wiki/How-to-implement-User-Defined-Operator)
