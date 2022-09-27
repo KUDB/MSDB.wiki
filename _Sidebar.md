@@ -3,8 +3,8 @@
 
 ## Operators
 * [Between](https://github.com/KUDB/MSDB/wiki/Operator::Between)
-* Build
-* filter
+* [Build](https://github.com/KUDB/MSDB/wiki/Operator::Build)
+* [filter](https://github.com/KUDB/MSDB/wiki/Operator::Filter)
 * Insert
 * Load
 * Project
