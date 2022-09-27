@@ -100,6 +100,7 @@ private:
 	std::shared_ptr<std::vector<std::string>> attrList_;
 };
 std::shared_ptr<projectOpr> OP_DLL_API Project(Array arr, project_pset::containerType& attrList);
-std::shared_ptr<projectOpr> OP_DLL_API Project(std::shared_ptr<AFLOperator> qry, project_pset::containerType& attrList);
+std::shared_ptr<projectOpr> OP_DLL_API Project(std::shared_ptr<AFLOperator> qry, 
+					       project_pset::containerType& attrList);
 }}	// op // msdb
 ```
