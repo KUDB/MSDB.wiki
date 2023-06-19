@@ -1,13 +1,19 @@
 # Array Desc
-- dimensionDescs : description for dimensions of the array
-- attributeDescs : description for attributes of the array
 
+Each array has its description class.
+
+| type | name | notes |
+| ---  | ---  | ---   |
+| arrayId | id_ | |
+| std::string | name_ | |
+| [pDimensionDescs](#Dimension-Desc) | dimDescs_ | description for dimensions of the array |
+| [pAttributeDescs](#Attribute-Desc) | attrDescs_ | description for attributes of the array |
 
 ***
 
 # Dimension Desc
 
-Description for dimensions of the array
+Description for dimensions of the array.
 - Inherits std::vector<std::shared_ptr\<dimensionDesc\>>
 
 ## Member variables
@@ -25,7 +31,7 @@ Description for dimensions of the array
 
 # Attribute Desc
 
-Description for attributes of the array
+Description for attributes of the array.
 - Inherits std::vector<std::shared_ptr\<attributeDesc\>>
 
 ## Member variables
@@ -44,4 +50,44 @@ Description for attributes of the array
 ## Attribute Parameters
 paramType = std::map<std::string, std::string>
 
+***
 
+# Chunk Desc
+
+Each chunk of an array has its description class.
+
+## Member variables
+
+| type | name | notes |
+| ---  | ---  | ---   |
+| chunkId id_ | chunk id |
+| pAttributeDesc | attrDesc_ | attribute desc |
+| chunkSize | mSize_ | materialized size |
+| chunkSize | cSize_ | compressed size, default: cSize == mSize or INVALID_CHUNK_SIZE |
+| bool | useCompression_ | can be compressed |
+| encodingType | cType_ | compressed method type, default: CompressionMethod::NONE |
+| dimension | dims_ | dimensions |
+| dimension | blockDims_ | block dimensions |
+| coor | sp_ | start point |
+| coor | ep_ | end point |
+| coor | chunkCoor_ | chunk coordinate |
+
+***
+
+# Block Desc
+Each block of a chunk has its description class.
+
+## Member variables
+
+| type | name | notes |
+| ---  | ---  | ---   |
+| blockId | id_ | Block id in a Chunk |
+| blockSize | mSize_ | Materialized size |
+| blockSize | mOffset_ | Memory offset in ChunkBuffer |
+| dimension | dims_ | Dimensions |
+| coor | blockCoor_ | Block coordinate in a Chunk |
+| dataType | _dataType | Item data type |
+| coor | sp_ | Start point in a Chunk |
+| coor | ep_ | End point in a Chunk |
+| coor | isp_ | Item start point |
+| coor | iep_ | Item end point |
