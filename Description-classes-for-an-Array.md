@@ -8,7 +8,7 @@
 # Dimension Desc
 
 Description for dimensions of the array
-- Inherits std::vector<std::shared_ptr<dimensionDesc>>
+- Inherits std::vector<std::shared_ptr\<dimensionDesc\>>
 
 ## Member variables
 
@@ -26,7 +26,7 @@ Description for dimensions of the array
 # Attribute Desc
 
 Description for attributes of the array
-- Inherits std::vector<std::shared_ptr<attributeDesc>>
+- Inherits std::vector<std::shared_ptr\<attributeDesc\>>
 
 ## Member variables
 
