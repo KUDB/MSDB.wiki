@@ -6,15 +6,21 @@ Each array has its description class.
 | ---  | ---  | ---   |
 | arrayId | id_ | |
 | std::string | name_ | |
-| [pDimensionDescs](#Dimension-Desc) | dimDescs_ | description for dimensions of the array |
-| [pAttributeDescs](#Attribute-Desc) | attrDescs_ | description for attributes of the array |
+| [pDimensionDescs](#dimension-desc) | dimDescs_ | description for dimensions of the array |
+| [pAttributeDescs](#attribute-desc) | attrDescs_ | description for attributes of the array |
 
 ***
 
 # Dimension Desc
 
-Description for dimensions of the array.
-- Inherits std::vector<std::shared_ptr\<dimensionDesc\>>
+Description for dimensions of the array.\
+
+
+| Implemented in <array/dimensionDesc.h> |
+|----------------------------------------|
+
+**dimensionDescs** = std::vector<std::shared_ptr\<dimensionDesc\>>\
+**pDimensionDescs** = std::shared_ptr\<dimensionDescs\>
 
 ## Member variables
 
@@ -32,7 +38,12 @@ Description for dimensions of the array.
 # Attribute Desc
 
 Description for attributes of the array.
-- Inherits std::vector<std::shared_ptr\<attributeDesc\>>
+
+| Implemented in <array/attributeDesc.h> |
+|----------------------------------------|
+
+**attributeDescs** = std::vector<std::shared_ptr\<attributeDesc\>>\
+**pAttributeDescs** = std::shared_ptr\<dimensionDescs\>
 
 ## Member variables
 
@@ -41,14 +52,20 @@ Description for attributes of the array.
 | attributeId | id_ | |
 | std::string | name_ | |
 | dataType | dataType_| |
-| [paramType](#Attribute-Parameters) | optionalParams_ | |
+| [paramType](#attribute-parameters) | optionalParams_ | |
 | size_t | typeSize_ | |
 | int | compType_ | compression chunk type, default:NONE |
 | materializedType | matType_ |	materialized chunk type, default:flatten |
 
 
 ## Attribute Parameters
-paramType = std::map<std::string, std::string>
+
+| Implemented in <array/attributeDesc.h> |
+|----------------------------------------|
+
+**paramType** = std::map<std::string, std::string>
+
+Use **make_attr_param(std::string key, std::string value)** to make attribute parameters.
 
 ***
 
